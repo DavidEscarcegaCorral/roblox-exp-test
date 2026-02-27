@@ -3,8 +3,18 @@
   "tree": {
     "$className": "DataModel",
 
+    "ReplicatedStorage": {
+      "$path": "src/ReplicatedStorage"
+    },
+
     "ServerScriptService": {
-      "$path": "src/server"
+      "$ignoreUnknownInstances": true,
+      "$path": "src/ServerScriptService"
+    },
+
+    "StarterPlayer": {
+      "$ignoreUnknownInstances": true,
+      "$path": "src/StarterPlayer"
     },
 
     "Workspace": {
