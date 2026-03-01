@@ -18,16 +18,9 @@
     },
 
     "Workspace": {
+      "$className": "Workspace",
       "$ignoreUnknownInstances": true,
-      "tycoon": {
-        "$className": "Folder",
-        "$ignoreUnknownInstances": true,
-        "scripts": {
-          "$className": "Folder",
-          "$ignoreUnknownInstances": true,
-          "$path": "src/tycoon_scripts"
-        }
-      }
+      "$path": "src/Workspace"
     }
   }
 }
