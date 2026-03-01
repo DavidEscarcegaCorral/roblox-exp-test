@@ -5,4 +5,8 @@
 /*.rbxlx.lock
 /*.rbxl.lock
 
+Packages/
+sourcemap.json
+wall.lock
+
 sourcemap.json
