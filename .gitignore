@@ -5,6 +5,9 @@
 /*.rbxlx.lock
 /*.rbxl.lock
 
+# Idea Files
+/.idea
+
 Packages/
 sourcemap.json
 wall.lock
